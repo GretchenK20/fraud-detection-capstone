@@ -36,7 +36,7 @@ Since these results come from one month of public data, the dollar figures show 
 ## Final Report & Video
 
 - 📄 **[Read the final report (PDF)](Capstone_FinalReport_Kolthoff.pdf)**: business problem, data preparation, exploratory analysis, model comparison, recommendations, ethics, and the full code appendix
-- 🎥 **[Watch the video presentation](https://cdnapisec.kaltura.com/p/2056961/sp/205696100/embedIframeJs/uiconf_id/32930981/partner_id/2056961?iframeembed=true&playerId=kaltura_player&entry_id=1_ys1in0bj)**
+
 
 ---
 
