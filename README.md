@@ -4,15 +4,16 @@
 
 A machine learning model and smarter review queue that help a small fraud team catch far more fraud dollars with the same number of analysts, while being upfront about what that means for honest customers.
 
-**Jump to:** [Executive Summary](#executive-summary) · [Final Report & Video](#final-report--video) · [Interactive Dashboard](#interactive-dashboard) · [Results](#results) · [Reflection](#reflection-and-feedback) · [Ethical & AI Use Statement](#ethical-and-ai-use-statement) · [Contact](#contact)
+**Jump to:** [Executive Summary](#executive-summary) · [Final Report](#final-report) · [Interactive Dashboard](#interactive-dashboard) · [Reflection](#reflection-and-feedback) · [Ethical & AI Use Statement](#ethical-and-ai-use-statement) · [Contact](#contact)
 
-| ~54% | 6× | 74% | 6.3× → 2.2× |
-|---|---|---|---|
-| of fraud dollars caught by the final system (~$246K in the test month) | the baseline's fraud dollars with the chosen model alone (33.6% vs. 5.4%) | fewer false alarms in the review queue (360 vs. 1,407) | how often honest Product C customers are flagged vs. average |
 
 ---
 
 ## Executive Summary
+
+| ~54% | 6× | 74% | 6.3× → 2.2× |
+|---|---|---|---|
+| of fraud dollars caught by the final system (~$246K in the test month) | the baseline's fraud dollars with the chosen model alone (33.6% vs. 5.4%) | fewer false alarms in the review queue (360 vs. 1,407) | how often honest Product C customers are flagged vs. average |
 
 **Stakeholder:** Scarlett Smith, Fraud Strategy Manager at a mid-size U.S. card issuer. She owns the fraud rules, manages the analysts, and reports fraud losses to the Chief Risk Officer.
 
@@ -33,10 +34,9 @@ Since these results come from one month of public data, the dollar figures show 
 
 ---
 
-## Final Report & Video
+## Final Report
 
-- 📄 **[Read the final report (PDF)](Capstone_FinalReport_Kolthoff.pdf)**: business problem, data preparation, exploratory analysis, model comparison, recommendations, ethics, and the full code appendix
-
+📄 **[Read the final report (PDF)](Capstone_FinalReport_Kolthoff.pdf)**: business problem, data preparation, exploratory analysis, model comparison, recommendations, ethics, and the full code appendix.
 
 ---
 
@@ -50,34 +50,6 @@ To help Scarlett explore the results on her own, I built a two-page interactive 
 - **Who Gets Flagged:** shows how often honest customers in each group are sent to review or asked to verify, compared to the average customer, by product, card type, device, or email provider.
 
 I left overall accuracy off on purpose, since approving every transaction would already be 96.5% accurate while catching no fraud. The dashboard turns the model's results into a tool Scarlett can use to plan staffing, set review limits, and explain her decisions to her team and the Chief Risk Officer.
-
----
-
-## Results
-
-### What the data shows
-- **Fraud is rare (3.5%)**, so accuracy is misleading: approving everything is 96.5% accurate and catches nothing.
-- **Fraud shifts over time** (weekly rate of 1.85% to 5.06%), so every model was tested on a month it never saw.
-- **Risk is concentrated:** 11.7% fraud for Product C vs. 2.0% for Product W.
-
-![Class balance](fig1_class_balance.png)
-![Weekly fraud rate over time](fig4_fraud_rate_over_time.png)
-![Fraud rate by segment](fig5_fraud_rate_by_segment.png)
-
-### Model comparison (riskiest 2% of the test month sent to review)
-
-| System | Fraud dollars caught |
-|---|---|
-| Logistic regression (baseline) | 5.4% |
-| Random forest | 25.8% |
-| LightGBM, untuned (**chosen model**) | 33.6% |
-| LightGBM, weighted toward large purchases | 42.6% |
-| **Final system** (chosen model + smarter queue + verification step) | **53.9%** (95% range: 49.2%–58.3%) |
-
-I chose the untuned LightGBM over the weighted version because it caught about 100 more fraud cases with about 100 fewer false alarms and was simpler to maintain. The final system then recovered the missing high-dollar fraud by filling 80% of review slots by fraud score and 20% by expected loss (score × amount).
-
-![Fraud dollars captured by review budget](fig11_capture_curve.png)
-![Confusion matrix](fig10_confusion_matrix.png)
 
 ---
 
@@ -101,9 +73,7 @@ This capstone taught me that how a problem is framed matters as much as the mode
 
 ---
 
-**Tools:** Python, pandas, scikit-learn, LightGBM, SHAP, matplotlib, Tableau Public, Claude
-
 ## Contact
 
-**Gretchen Kolthoff** 
+**Gretchen Kolthoff** · St. Louis, MO
 [LinkedIn](https://www.linkedin.com/in/gretchenkolthoff) · [GitHub](https://github.com/GretchenK20) · [gretchenkolt@icloud.com](mailto:gretchenkolt@icloud.com)
