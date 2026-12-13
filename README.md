@@ -76,4 +76,4 @@ This capstone taught me that how a problem is framed matters as much as the mode
 ## Contact
 
 **Gretchen Kolthoff** · St. Louis, MO
-[LinkedIn](https://www.linkedin.com/in/gretchenkolthoff) · [GitHub](https://github.com/GretchenK20) · [gretchenkolt@icloud.com](mailto:gretchenkolt@icloud.com)
+ [GitHub](https://github.com/GretchenK20) · [gretchenkolt@icloud.com](mailto:gretchenkolt@icloud.com)
